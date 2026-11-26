@@ -5,6 +5,8 @@
 | skill | 用途 |
 |---|---|
 | `mx-writing` | 写或改中英文的技术类文章：项目设计报告与 PRD、进度汇报与调研报告、知识文档、技术分享，以及发到公众号、博客、X、Hacker News、Reddit 的技术文章。来源与取舍见 `skills/mx-writing/references/sources.md` |
+| `builderpulse-humanize-zh` | 写中文技术/产品日报与资讯文章（如「今天做什么 · BuilderPulse 日报」）和发布前自查：先定主线、少模板、数字带语境，不编造数字、链接和引文；也用来改写机器腔草稿 |
+| `llm-collection-reliability` | 用 LLM、浏览器或连接器读网页/帖子/接口做资讯采集或摘要前用：统一成功失败判定、缺口标注，禁止编造字段 |
 
 ## 安装
 
