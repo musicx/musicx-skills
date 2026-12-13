@@ -167,7 +167,9 @@ def cmd_archive(args) -> None:
         meta["doc_date"] = args.doc_date
     meta |= {"captured": f"{today:%Y-%m-%dT%H:%M}", "sha256": sha}
     head = yaml.dump(meta, Dumper=Dumper, sort_keys=False, allow_unicode=True)
-    (root / entry / "source.md").write_text(f"---\n{head}---\n{content}")
+    # Converted web pages carry literal "[[...]]" (citation marks, [edit] links); escape them so they are not wikilinks.
+    body = content.replace("[[", "[\\[")
+    (root / entry / "source.md").write_text(f"---\n{head}---\n{body}")
     if args.original:
         shutil.copyfile(args.original, root / entry / f"original{Path(args.original).suffix.lower()}")
     print(entry)
